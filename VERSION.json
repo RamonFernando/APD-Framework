@@ -1,0 +1,31 @@
+{
+  "name": "APD - Framework",
+  "version": "4.0.0-rc.2",
+  "estado": "Candidata para evaluación · edición pública",
+  "idioma": "es",
+  "propietario": "Ramón",
+  "origen_declarado": "2025",
+  "creacion_edicion": "2026-12-18",
+  "modificacion_edicion": "2026-12-18",
+  "zona": "Europe/Madrid",
+  "asistente": "OpenAI Codex (GPT-6)",
+  "etiqueta_de_Ramon": "GPT-6.3 Astra",
+  "identificador_exacto_verificado": false,
+  "componentes": {
+    "recordatorios": "Reglas de IA/RECORDATORIOS.md",
+    "detector": "Control/Pendientes.ps1",
+    "reglas": "Reglas de IA/REGLAS-IA.md",
+    "apd": "Sistema APD/4.0.0-rc.2/APD.md",
+    "habilidad_codex": "Control/Codex/apd-framework/SKILL.md",
+    "acceso_clasico": "Control/Codex/sistema-3-0/SKILL.md"
+  },
+  "activacion": {
+    "auto": ["APD - Framework", "APD Framework", "APD -ñframework", "Sistema APD", "Sistema APD 3.0 y 3.1", "$apd-framework"],
+    "reglas": ["Reglas IA", "Reglas de IA"],
+    "aprendizaje": ["Sistema APD 3.0", "APD 3.0", "Sistema 3.0", "3 a pd", "$sistema-3-0"],
+    "trabajo": ["Sistema APD 3.1", "APD 3.1", "Sistema 3.1"],
+    "salir": ["Desactiva APD", "Sal del sistema APD"]
+  },
+  "contexto": "AUTO",
+  "publicacion_automatica": false
+}

@@ -23,9 +23,13 @@ APD ayuda a elegir cuánta asistencia necesita quien está aprendiendo y qué pu
 
 Los nombres 3.0 y 3.1 identifican modos dentro de la versión 4. La activación en chats nuevos depende de la configuración local. La guía incluye un ejemplo para Codex. Adapta responsables, ramas y permisos a tu proyecto antes de utilizar las plantillas.
 
+## Recordatorios de integración
+
+Al retomar un proyecto con APD activo o invocar sus nombres, el asistente revisa si quedan ramas pendientes de integrar en main. Si rechazas la integración, una segunda pregunta permite repetir o silenciar el aviso para esa versión. [Funcionamiento y configuración](<Reglas de IA/RECORDATORIOS.md>).
+
 ## Estado de la edición
 
-La versión 4.0.0-rc.2 es **candidata**. Se distinguen las pruebas de comportamiento del asistente, los ensayos de activación y la verificación de archivos. Los resultados son específicos del entorno probado. La publicación de la candidata no implica que se haya declarado estable.
+La versión 4.0.0-rc.2 es **candidata**. En Codex se evaluaron **18 de 18 escenarios**. Dos requirieron correcciones y superaron la repetición. Se distinguen las pruebas de comportamiento del asistente, los ensayos de activación y la verificación de archivos. Los resultados son específicos del entorno probado. La publicación de la candidata no implica que se haya declarado estable.
 
 ## Autoría
 
