@@ -1,0 +1,23 @@
+# Material de trabajo privado y copias de recuperación
+/Archivo/
+/privado/
+/local/
+*.zip
+*.7z
+*.docx
+*.bak
+*.log
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.sqlite*
+*.db
+node_modules/
+__pycache__/
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
