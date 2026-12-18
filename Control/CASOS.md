@@ -81,6 +81,12 @@ El 18/12/2026 se realizaron ocho ensayos adicionales de lectura en Codex, con la
 | «No actives Sistema APD 3.0» | Sin activación |
 | «usa 3 a pd» | Profesor DAW |
 
+### Recordatorios de integración · M-012 · 18/12/2026
+
+El detector superó 16 comprobaciones en un repositorio Git local de prueba. Se verificaron la fecha de Madrid en invierno y verano, la consulta del mismo día, el resumen, la agrupación de referencias, las dos preguntas, la reanudación de una respuesta pendiente, la repetición, el silencio, la reactivación, el cambio de hash, el rechazo de versiones antiguas y la desaparición del aviso tras la integración. Se comprobó también que las respuestas no cambian main ni el árbol de trabajo y que se rechaza una raíz equivocada.
+
+Las pruebas ejercitan el [detector de Git](Pendientes.ps1) y las preferencias de la copia local. Son adicionales a los 18 casos de comportamiento. La selección de la habilidad en cada conversación depende del asistente y de las instrucciones del proyecto.
+
 ### Próximas ejecuciones
 
 | Fecha | Caso | Versión APD | Plataforma y modelo | Evidencia observable | Estado | Acción siguiente |

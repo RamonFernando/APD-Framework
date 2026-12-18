@@ -10,6 +10,7 @@ Creación de la copia de la plantilla antigua en disco · 12/06/2026. Creación 
 | M-005 | 18/12/2026 | Codex · alias «GPT-6.3 Astra» | Aprobación rastreable en la tarea y subrama solo en proyectos con cierre diario |
 | M-006 | 18/12/2026 | Codex basado en GPT-6 · alias «GPT-6.3 Astra» | «Reglas IA» y «Reglas de IA» en APD - Framework 4.0.0-rc.2, acceso desde Codex y plantilla para otros asistentes |
 | M-009 | 18/12/2026 | Codex basado en GPT-6 · alias «GPT-6.3 Astra» | Advertir de las diferencias entre la ficha y el estado real antes de escribir. Caso 11 repetido. |
+| M-012 | 18/12/2026 | Codex basado en GPT-6 · alias «GPT-6.3 Astra» | Recordatorios por proyecto y hash al retomar y activar. Día natural de Madrid. |
 
 El [registro maestro](../HISTORIAL.md) conserva la procedencia y el grado de certeza. Añadir una fila por cambio con el mismo ID que el registro maestro. No duplicar allí el contenido de la regla.
 

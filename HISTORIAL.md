@@ -35,6 +35,7 @@ La autoría del método y las decisiones de dirección corresponden a Ramón. El
 | M-009 | 18/12/2026 | 18/12/2026 | Codex basado en GPT-6 · alias «GPT-6.3 Astra» | Caso 11. Comunicar las divergencias de la ficha antes de escribir. |
 | M-010 | 18/12/2026 | 18/12/2026 | Codex basado en GPT-6 · alias «GPT-6.3 Astra» | Caso 18. Evitar adelantar la respuesta de una variante en la ficha de aprendizaje. |
 | M-011 | 18/12/2026 | 18/12/2026 | Ramón y Codex basado en GPT-6 | [Evaluación de 18 escenarios](Control/CASOS.md) y edición pública de la candidata, sin documentos privados. |
+| M-012 | 18/12/2026 | 18/12/2026 | Ramón y Codex basado en GPT-6 · alias «GPT-6.3 Astra» | [Recordatorios de integración](<Reglas de IA/RECORDATORIOS.md>) al retomar o activar APD, con dos preguntas y preferencias locales por cambio. |
 | G-001 | 18/12/2026 | 18/12/2026 | Ramón y Codex | Presentación y exclusión de archivos privados. |
 | G-002 | 18/12/2026 | 18/12/2026 | Codex | Preparar los módulos, habilidades, plantillas y documentación pública de la candidata. |
 

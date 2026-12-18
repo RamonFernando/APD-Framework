@@ -21,7 +21,9 @@ Ramón define el objetivo y las autorizaciones. Aplicar el [núcleo APD](<../Sis
 
 Asignar por competencia y disponibilidad. Un modelo o una persona puede desempeñar varios roles. No presentar una autorrevisión como independiente. Conservar prefijos G, C y U si el proyecto ya los usa. Usar identificadores estables por tarea, incidencia, auditoría y decisión. Las iniciales no certifican la identidad de un modelo.
 
-## 3. Jornada de desarrollo
+## 3. Día natural de desarrollo
+
+Al retomar o activar APD, incluso si solo se recibe el comando, aplicar primero los [recordatorios de integración](RECORDATORIOS.md). Cada día natural de Madrid va desde las 00:00 incluidas hasta las 00:00 del día siguiente excluidas. Al cambiar la fecha, comprobar los pendientes antes de continuar. Ni la fecha ni la consulta autorizan integrar cambios.
 
 Aplicar este flujo en proyectos Git de Ramón que adopten el cierre diario. Un ejercicio sin Git no necesita crear ramas. En equipos externos respetar el procedimiento autorizado del repositorio.
 
@@ -53,7 +55,7 @@ Conservar separados los estados de implementación, pruebas automáticas, prueba
 
 Completar la [lista de cierre](Plantillas/CIERRE.md) sobre la candidata final. Revisar la diferencia completa contra la rama estable y verificar que no contiene secretos. Ejecutar las pruebas aplicables y comprobar el comportamiento real afectado. Una simulación por sí sola no acredita una prueba en el cliente. Ante un fallo o una comprobación necesaria pendiente, dejar el cambio en desarrollo. Registrar el motivo.
 
-Solo al terminar la jornada y con aprobación expresa de Ramón para esa candidata, integrar mediante solicitud de cambios que conserve los commits. Comprobar el resultado remoto. Crear etiqueta y ZIP verificado cuando exista una nueva versión estable. No confundir integración con instalación o publicación. Si cambia el contenido aprobado, evaluar y repetir la validación afectada.
+Solo en el cierre acordado o al resolver un pendiente, con las pruebas superadas y aprobación expresa de Ramón para esa candidata, integrar mediante solicitud de cambios que conserve los commits. Comprobar el resultado remoto. Crear etiqueta y ZIP verificado cuando exista una nueva versión estable. No confundir integración con instalación o publicación. Si cambia el contenido aprobado, evaluar y repetir la validación afectada.
 
 Para recuperar, distinguir código, preferencias y datos. Elegir la última copia comprobada y revertir en una rama de recuperación. Identificar los padres de una fusión antes de decidir cómo deshacerla. No aplicar instrucciones de reversión mecánicamente. Probar, registrar el resultado y pasar por revisión antes de integrar. En urgencias, seguir el plan de contingencia aprobado para ese proyecto.
 

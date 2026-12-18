@@ -2,6 +2,8 @@
 
 ## Estado al retomar
 
+Comprueba los [recordatorios de integración](../RECORDATORIOS.md) al reanudar y al activar APD. Si quedó sin respuesta la pregunta sobre repetir el aviso, retoma esa pregunta.
+
 Versión instalada, rama estable, rama de desarrollo, últimos commits comprobados, tareas pendientes, bloqueos, permisos vigentes y siguiente paso. Revisar frente al entorno antes de continuar.
 
 ## Diario de trabajo

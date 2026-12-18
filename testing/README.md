@@ -4,15 +4,16 @@ El [informe de resultados](../Control/CASOS.md) recoge los 18 casos. La cobertur
 
 ## Pruebas ejecutables
 
-En la raíz de la candidata, con PHP 8, Node.js 24 y PowerShell 7, ejecuta estos tres comandos.
+En la raíz de la candidata, con PHP 8, Node.js 24 y PowerShell 7, ejecuta estos cuatro comandos.
 
 ```text
 php testing/ejemplos.php
 node --test --test-isolation=none testing/aritmetica.test.cjs
 pwsh -NoProfile -File Control/Verificar.ps1
+pwsh -NoProfile -File testing/recordatorios.ps1
 ```
 
-El primer comando comprueba seis importes y una suma. El segundo comprueba dobles y paridad, incluidos negativos, cero y enteros grandes. El tercero verifica el paquete. Estos comandos por sí solos no reproducen la conversación del asistente.
+El primer comando comprueba seis importes y una suma. El segundo comprueba dobles y paridad, incluidos negativos, cero y enteros grandes. El tercero verifica el paquete. El cuarto comprueba los avisos en un repositorio local nuevo dentro de la carpeta temporal. No utiliza un remoto real. Estos comandos por sí solos no reproducen la conversación del asistente.
 
 ## Pruebas de comportamiento
 

@@ -21,6 +21,10 @@ Se conservan «3 a pd», «Sistema 3.0», «Sistema 3.1», «APD 3.0» y «APD 3
 
 En un chat nuevo vuelve a invocarlo. Si el asistente no conoce los nombres, usa el mensaje de inicio al final de esta página. En [Conservación](Control/CONSERVACION.md) figura cómo recuperar las dos habilidades locales de Codex.
 
+## Recordatorios al activar o retomar
+
+Al volver a un proyecto o escribir «Reglas IA», «Sistema APD» o «APD - Framework», el asistente revisa si quedan cambios sin integrar en main. Si rechazas la integración, te pregunta si debe recordártela de nuevo. El silencio se aplica solo al cambio elegido en la copia local. [Ver preguntas, ejemplos y opciones](<Reglas de IA/RECORDATORIOS.md>).
+
 ## Qué abrir
 
 | Necesito | Empiezo por | Resultado |

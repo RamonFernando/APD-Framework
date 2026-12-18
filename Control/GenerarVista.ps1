@@ -24,7 +24,7 @@ $sections = [ordered]@{
     'Sistema APD/HISTORIAL.md'='Historial de APD'
   }
   'Reglas de IA' = [ordered]@{
-    'Reglas de IA/REGLAS-IA.md'='Procedimiento'; "$tpl/PROYECTO.md"='Ficha de proyecto'
+    'Reglas de IA/REGLAS-IA.md'='Procedimiento'; 'Reglas de IA/RECORDATORIOS.md'='Recordatorios'; "$tpl/PROYECTO.md"='Ficha de proyecto'
     "$tpl/TAREA.md"='Tarea'; "$tpl/CONTINUIDAD.md"='Continuidad'; "$tpl/CIERRE.md"='Cierre'
     "$tpl/ASISTENTES.md"='Asistentes'; 'Reglas de IA/HISTORIAL.md'='Historial de reglas'
   }

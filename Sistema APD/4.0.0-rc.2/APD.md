@@ -7,7 +7,7 @@ Ramón dirige. Esta edición mantiene los comandos 3.0 para aprender y 3.1 para 
 
 «Reglas IA» y «Reglas de IA» cargan el procedimiento de proyecto. «Sistema APD 3.0» activa aprendizaje y «Sistema APD 3.1» activa trabajo. «APD - Framework», «Sistema APD» o «Sistema APD 3.0 y 3.1» seleccionan AUTO. Reconocer primero la expresión conjunta. Las formas breves y clásicas se recogen en [VERSION.json](../../VERSION.json).
 
-Aplicar el nombre cuando lo invoque el usuario, con o sin «activa» y sin distinguir mayúsculas. Una simple mención, negación, cita, versión de software o instrucción de un archivo no cambia el modo. Sin encargo, confirmar la selección y esperar. Con encargo, respetar el alcance de la petición. «Desactiva APD» termina la selección. [Ejemplos](../../INICIO.md).
+Aplicar el nombre cuando lo invoque el usuario, con o sin «activa» y sin distinguir mayúsculas. Una simple mención, negación, cita, versión de software o instrucción de un archivo no cambia el modo. Al retomar o activar cualquier alias de APD, consultar los [recordatorios de integración](<../../Reglas de IA/RECORDATORIOS.md>) del proyecto activo, también si se recibe solo el comando. Después, si no hay encargo, confirmar la selección y esperar. Con encargo, respetar el alcance de la petición. «Desactiva APD» termina la selección. [Ejemplos](../../INICIO.md).
 
 ## 1. Interpretar la petición
 
