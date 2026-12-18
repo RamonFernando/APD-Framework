@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sistema 3.0 (PD)"
+  short_description: "Acceso clásico a APD para aprender con 3 a pd"
+  default_prompt: "Activa $sistema-3-0 para aprender con el modo Profesor DAW."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "APD - Framework"
+  short_description: "Reglas IA y Sistema APD 3.0 y 3.1 de Ramón"
+  default_prompt: "Activa $apd-framework y elige el modo según mi tarea."
