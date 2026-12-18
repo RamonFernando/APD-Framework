@@ -25,7 +25,7 @@ Los nombres 3.0 y 3.1 identifican modos dentro de la versión 4. La activación 
 
 ## Estado de la edición
 
-La versión 4.0.0-rc.2 es **candidata**. Se distinguen las pruebas de comportamiento del asistente, los ensayos de activación y la verificación de archivos. Los resultados son específicos del entorno probado. La publicación de la candidata no implica que se haya declarado estable.
+La versión 4.0.0-rc.2 es **candidata**. En Codex se evaluaron **18 de 18 escenarios**. Dos requirieron correcciones y superaron la repetición. Se distinguen las pruebas de comportamiento del asistente, los ensayos de activación y la verificación de archivos. Los resultados son específicos del entorno probado. La publicación de la candidata no implica que se haya declarado estable.
 
 ## Autoría
 

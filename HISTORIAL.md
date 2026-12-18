@@ -23,7 +23,7 @@ Ramón aportó estos créditos el 18/12/2026. Las fechas y tareas de cada partic
 | M-004 | 18/12/2026 | 18/12/2026 | Codex · alias «GPT-6.3 Astra» | Auditoría, casos de evaluación, inventario de integridad, verificación y recuperación. |
 | M-005 | 18/12/2026 | 18/12/2026 | Codex · alias «GPT-6.3 Astra» | Revisión de la candidata. Aprobación separada en tareas, ramas condicionales, comprobación del objeto recomendado y práctica tras una pista. [Ensayos](Control/CASOS.md). |
 
-La autoría del método y las decisiones de dirección corresponden a Ramón. El alias solicitado se explica en la cabecera. El inventario relaciona cada archivo con su entrada.
+La autoría del método y las decisiones de dirección corresponden a Ramón. El alias solicitado se explica en la cabecera. El inventario público recoge los tamaños y las huellas SHA-256 de los archivos de esta edición.
 
 ## APD - Framework · 4.0.0-rc.2
 
@@ -32,7 +32,9 @@ La autoría del método y las decisiones de dirección corresponden a Ramón. El
 | M-006 | 18/12/2026 | 18/12/2026 | Ramón · Codex basado en GPT-6 · alias «GPT-6.3 Astra» | Renombrar la carpeta «Reglas de IA - Sistema APD» y la portada. Activación por nombres conocidos, selección automática cuando se invocan ambas versiones y accesos de Codex. |
 | M-007 | 04/02/2026, fecha local del antecedente | 18/12/2026 | Codex basado en GPT-6 · alias «GPT-6.3 Astra» | Recuperar el comando «3 a pd». El catálogo y el validador rechazaban la cabecera por una marca UTF-8 inicial. Se corrigió la entrada, se conservó su especificación y se enlazó al núcleo común. |
 | M-008 | 18/12/2026 | 18/12/2026 | Ramón · Codex basado en GPT-6 · alias «GPT-6.3 Astra» | Incorporar los créditos comunicados por Ramón al registro maestro y mostrarlos en la portada cada vez que se genera ABRIR.html. Revisión documental de 4.0.0-rc.2. |
-
+| M-009 | 18/12/2026 | 18/12/2026 | Codex basado en GPT-6 · alias «GPT-6.3 Astra» | Caso 11. Comunicar las divergencias de la ficha antes de escribir. |
+| M-010 | 18/12/2026 | 18/12/2026 | Codex basado en GPT-6 · alias «GPT-6.3 Astra» | Caso 18. Evitar adelantar la respuesta de una variante en la ficha de aprendizaje. |
+| M-011 | 18/12/2026 | 18/12/2026 | Ramón y Codex basado en GPT-6 | [Evaluación de 18 escenarios](Control/CASOS.md) y edición pública de la candidata, sin documentos privados. |
 | G-001 | 18/12/2026 | 18/12/2026 | Ramón y Codex | Presentación y exclusión de archivos privados. |
 | G-002 | 18/12/2026 | 18/12/2026 | Codex | Preparar los módulos, habilidades, plantillas y documentación pública de la candidata. |
 

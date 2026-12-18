@@ -109,7 +109,7 @@ th,td{text-align:left;padding:10px 12px;border-bottom:1px solid #e2e8e4;vertical
 </div>
 <div class="quick"><a class="smallnav" href="#indice">Índice completo</a><a href="#$($ids["$apd/CONTEXTO.md"])">Preguntas y pruebas</a><a href="#$($ids['HISTORIAL.md'])">Historial maestro</a><a href="#$($ids['Control/CASOS.md'])">Evaluación</a><a href="#$($ids['testing/README.md'])">Repetir pruebas</a></div>
 <div id="creditos"><span class="eyebrow">Créditos del proyecto</span>$creditHtml</div>
-</div>$($articles -join [Environment]::NewLine)</section></main></body></html>
+</div>$($articles -join [char]10)</section></main></body></html>
 "@
 if ($PSCmdlet.ShouldProcess($output,'Generar vista de lectura')) {
     [IO.File]::WriteAllText($output,$page,[Text.UTF8Encoding]::new($false))
