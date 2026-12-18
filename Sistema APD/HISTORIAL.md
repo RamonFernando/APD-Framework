@@ -11,6 +11,7 @@ Creación del método declarada por Ramón · 2025. Fecha exacta pendiente. Crea
 | M-002 | 18/12/2026 | Codex · GPT-6.3 Astra, alias indicado por Ramón | 4.0.0-rc.1, núcleo común, CONTEXTO=AUTO, autorizaciones y módulos de aprendizaje y trabajo |
 | M-005 | 18/12/2026 | Codex · alias «GPT-6.3 Astra» | Precisar la prueba por objeto y la propuesta de una variante tras una pista |
 | M-006 y M-007 | 18/12/2026 | Codex basado en GPT-6 · alias «GPT-6.3 Astra» | 4.0.0-rc.2, activación por nombres habituales y recuperación de la entrada clásica |
+| M-010 | 18/12/2026 | Codex basado en GPT-6 · alias «GPT-6.3 Astra» | Reservar la respuesta en las fichas de práctica hasta que el alumno lo intente. Caso 18 repetido. |
 
 Las fechas del curso y la del documento son hechos distintos. Consultar el [registro maestro](../HISTORIAL.md) para las fuentes y el formato de la siguiente intervención.
 
