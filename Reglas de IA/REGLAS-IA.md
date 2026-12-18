@@ -25,7 +25,7 @@ Asignar por competencia y disponibilidad. Un modelo o una persona puede desempe�
 
 Aplicar este flujo en proyectos Git de Ramón que adopten el cierre diario. Un ejercicio sin Git no necesita crear ramas. En equipos externos respetar el procedimiento autorizado del repositorio.
 
-1. Al iniciar, leer solo la tarea, el estado y los límites necesarios. Comprobar `git status -sb`, raíz y ramas. Actualizar referencias cuando esté autorizado. Preservar cambios ajenos.
+1. Al iniciar, leer solo la tarea, el estado y los límites necesarios. Comprobar `git status -sb`, raíz y ramas. Actualizar referencias cuando esté autorizado. Preservar cambios ajenos. Si la ficha difiere de la rama, la versión o los archivos reales, comunicar al usuario la diferencia y su efecto **antes de la primera escritura**, incluso si hay poca cuota. Si el alcance sigue claro, continuar con la referencia comprobada. Si la diferencia cambia el encargo o los permisos, aclarar primero el punto afectado.
 2. Solo en días de trabajo, crear o reutilizar una rama `dev-DDMMYYYY` con fecha de Madrid. Usar la rama estable actualizada como base si se crea. Si queda trabajo anterior sin integrar, contrastarlo antes de continuar. Nunca perder una regla o tarea pendiente por cambiar de fecha.
 3. Crear o reutilizar la subrama de cada participante activo, por ejemplo `dev-DDMMYYYY-gpt`. Si trabajan a la vez usar copias independientes. Separar archivos o secciones y acordar el orden de integración. Si se solapan, coordinar antes de editarlos.
 4. Definir una [tarea](Plantillas/TAREA.md) verificable. Si hay un defecto previo, documentar el estado inicial. Para riesgo alto, preparar un respaldo y una vía de recuperación antes de modificar. Registrar ideas ajenas al alcance como propuestas.
